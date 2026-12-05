@@ -1,0 +1,5 @@
+# Ignorar todo excepto el código y el README
+*
+!.gitignore
+!restaurante_promocion.py
+!README.md
